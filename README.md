@@ -388,12 +388,6 @@ Este projeto foi desenvolvido para fins educacionais como trabalho de faculdade.
 - 📧 Email: Ramonfishh@gmail.com
 - 🐙 GitHub: [@RamonSantos9](https://github.com/RamonSantos9)
 
-## 🙏 Agradecimentos
-
-- [Brasil.io](https://brasil.io/) pelos dados de COVID-19
-- Comunidade Python por ferramentas excelentes
-- Professores e colegas da faculdade
-
 ---
 
 **⚠️ Importante**: Este projeto é para fins educacionais. Sempre verifique a precisão dos dados e consulte fontes oficiais para informações sobre COVID-19.

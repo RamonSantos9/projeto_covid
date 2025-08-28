@@ -26,7 +26,7 @@ Esta pasta contém os dados necessários para executar o projeto COVID-19.
 
 1. Acesse: https://brasil.io/dataset/covid19/files/
 2. Baixe: `caso_full.csv.gz`
-3. Coloque na pasta `data/`
+3. Coloque na pasta `data/` sem extrair o arquivo
 
 ### **Opção 2: Executar Script**
 
