@@ -1,0 +1,36 @@
+# Arquivos de dados grandes
+data/*.csv.gz
+data/*.csv
+data/casos_limpos.csv
+data/caso_full.csv.gz
+
+# Arquivos de saída gerados
+outputs/*.pdf
+outputs/*.csv
+outputs/relatorio_covid.*
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ambiente virtual
+venv/
+env/
+ENV/
